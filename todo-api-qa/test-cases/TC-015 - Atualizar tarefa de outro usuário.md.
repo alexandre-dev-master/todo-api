@@ -1,0 +1,22 @@
+# TC-015 - Atualizar tarefa de outro usuário
+
+Objetivo
+
+A API deve impedir que um usuário comum atualize tarefas de outro usuário
+
+Pré-condições
+
+- API em execução.
+- Dois usuários comuns cadastrados.
+- Existência de uma tarefa pertencente ao primeiro usuário.
+- Token JWT válido do segundo usuário.
+
+Passos
+
+1. Acessar a documentação Swagger em `/docs`.
+2. Autorizar as requisições com o token do usuário que não é proprietário da tarefa.
+3. Enviar uma requisição `PUT /tasks/{task_id}` utilizando o ID de uma tarefa pertencente ao outro usuário e informando novos valores para seus campos.
+
+Resultado esperado
+
+A API deve retornar HTTP 403 (Forbidden), com a mensagem "You do not have permission to update this task.". Os dados da tarefa original devem permanecer inalterados.

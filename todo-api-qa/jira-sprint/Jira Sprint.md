@@ -4,7 +4,7 @@ Visão consolidada dos itens exportados do Jira referentes à **NQA Sprint 1** n
 
 ## Evidência Visual do Jira
 
-* **Captura da sprint / lista no Jira:** ![Print da NQA Sprint 1 no Jira](./jira%20print.png)
+* **Captura da sprint / lista no Jira:** ![Print da NQA Sprint 1 no Jira]((./Jira%20Print.png))
 
 ## Métricas Gerais do Export
 

@@ -26,6 +26,6 @@ Visão consolidada dos itens exportados do Jira referentes à **NQA Sprint 1** n
 * **`NQA-8` — `[US-06]` Atualizar tarefa** → `TC-011` (`NQA-20`), `TC-015` (`NQA-24`), `TC-022` (`NQA-31`)
 * **`NQA-9` — `[US-07]` Excluir tarefa** → `TC-012` (`NQA-21`), `TC-016` (`NQA-25`)
 
-## Síntese para Portfólio
+## Resumo Executivo
 
 Gestão e rastreabilidade de testes de API REST (`Notes API`) no Jira Scrum (**NQA Sprint 1**), cobrindo autenticação, controle de acesso (RBAC), operações CRUD de tarefas, isolamento entre usuários e validações de entrada, com todos os 29 itens (`NQA-3` a `NQA-31`) concluídos (`Feito`) e vinculados à matriz de rastreabilidade no repositório.

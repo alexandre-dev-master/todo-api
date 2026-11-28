@@ -1,6 +1,6 @@
 # Relatório de Execução - Notes API (Rodada 03)
 
-- Período: 20 a 22/11/2026
+- Período: 21/11/2026
 - Ambiente: Local (`/docs` via Swagger UI)
 - Verificação complementar: SQLite via terminal
 - Escopo: Gerenciamento de tarefas e controle de acesso.
